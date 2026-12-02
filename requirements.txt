@@ -1,0 +1,17 @@
+torch>=2.0
+torchvision>=0.15
+opencv-python>=4.8
+pandas>=2.0
+numpy>=1.24
+Pillow>=9.5
+PyYAML>=6.0
+requests>=2.30
+tqdm>=4.65
+matplotlib>=3.7
+seaborn>=0.12
+scipy>=1.10
+psutil>=5.9
+ultralytics>=8.0
+firebase-admin>=6.0   # optional: cloud sync to the mobile app
+# RPi.GPIO           # optional: install on the Raspberry Pi for the buzzer
+# dlib               # optional: only for experiments/landmarks_ear_mar.py

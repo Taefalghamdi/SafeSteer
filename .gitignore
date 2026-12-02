@@ -1,0 +1,17 @@
+# Secrets - never commit these
+*.json
+!notebooks/*.json
+.env
+kaggle.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Large / generated files
+datasets/
+runs/
+*.mp4
+*.dat
